@@ -34,6 +34,15 @@
           "announcement_TUH3RV": {
             "type": "announcement",
             "settings": {
+              "text": "Stock up today to avoid any holiday shipping delays! 🚛☕️",
+              "color_scheme": "accent-1",
+              "link": "shopify://collections/coffees"
+            }
+          },
+          "announcement_bAgBQ8": {
+            "type": "announcement",
+            "disabled": true,
+            "settings": {
               "text": "Order ahead with our NEW Night Swim App!",
               "color_scheme": "accent-1",
               "link": "https://www.tryperdiem.com/mobile-app/night-swim-coffee"
@@ -41,7 +50,8 @@
           }
         },
         "block_order": [
-          "announcement_TUH3RV"
+          "announcement_TUH3RV",
+          "announcement_bAgBQ8"
         ],
         "settings": {}
       },
