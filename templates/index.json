@@ -15,14 +15,14 @@
         "heading": {
           "type": "heading",
           "settings": {
-            "heading": "NEW Natural Coffee from <br> Guji, Ethiopia"
+            "heading": "NEW HOLIDAY BLEND<br>Now available!"
           }
         },
         "button": {
           "type": "buttons",
           "settings": {
-            "button_label_1": "SHOP KERCHA",
-            "button_link_1": "shopify://products/kercha",
+            "button_label_1": "SHOP THE HOLIDAY BLEND",
+            "button_link_1": "shopify://products/the-holiday-blend-2026",
             "button_style_secondary_1": false,
             "button_label_2": "",
             "button_link_2": "",
@@ -46,7 +46,7 @@
         "/* Force video to cover the full width/height of banner */.banner video {width: 100% !important; height: 100% !important; object-fit: cover !important; object-position: center center !important; display: block;}"
       ],
       "settings": {
-        "image": "shopify://shop_images/20261118-DSC_0287xBlakePope.jpg",
+        "image": "shopify://shop_images/DSC_6713_2.jpg",
         "desktop_text_box_position": "center",
         "color_scheme": "background-2",
         "stack_images_on_mobile": true,
