@@ -34,7 +34,7 @@
           "announcement_TUH3RV": {
             "type": "announcement",
             "settings": {
-              "text": "Stock up today to avoid any holiday shipping delays! 🚛☕️",
+              "text": "Stock up today to avoid holiday shipping delays! 🚛☕️",
               "color_scheme": "accent-1",
               "link": "shopify://collections/coffees"
             }
