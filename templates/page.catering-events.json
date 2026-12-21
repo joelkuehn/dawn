@@ -40,13 +40,13 @@
         "buttons_nBkwJr"
       ],
       "custom_css": [
-        ".banner {margin-top: 40px;}",
-        ".banner__media img {filter: brightness(0.75);}",
-        ".banner__content {align-items: center; justify-content: center;}",
-        ".banner__box {display: flex; flex-direction: column; align-items: center; gap: 24px; padding: 0; background: none !important;}",
-        ".banner__box > * {margin: 0 !important;}",
-        ".banner__box h2 {color: #fff;}",
-        "@media (min-width: 750px) {.banner__box {transform: translateY(-120px); }}"
+        ".banner{margin-top:40px}",
+        ".banner__media img{filter:brightness(.6)}",
+        ".banner__box{display:flex;flex-direction:column;align-items:center;gap:24px;padding:0;background:none!important}",
+        ".banner__box>*{margin:0!important}",
+        ".banner h2{color:#fff}",
+        "@media(min-width:750px){.banner__box{transform:translateY(-120px)}}",
+        "@media(max-width:749px){.banner{min-height:0!important;aspect-ratio:4/3}.banner__content{position:absolute;inset:0;align-items:center!important;justify-content:center}}"
       ],
       "name": "t:sections.image-banner.presets.name",
       "settings": {
