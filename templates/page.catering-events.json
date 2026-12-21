@@ -27,7 +27,7 @@
           "type": "buttons",
           "settings": {
             "button_label_1": "View Catering Menu!",
-            "button_link_1": "https://eventsatnightswimcoffee.wufoo.com/forms/z1wislyg0pstw7r/",
+            "button_link_1": "https://cdn.shopify.com/s/files/1/0594/4957/3582/files/Night_Swim_Catering_Menu.pdf?v=1797878496",
             "button_style_secondary_1": false,
             "button_label_2": "",
             "button_link_2": "",
@@ -46,7 +46,7 @@
         ".banner__box > * {margin: 0 !important;}",
         ".banner h2 {color: #fff;}",
         "@media (min-width: 750px) {.banner__box {transform: translateY(-120px); }}",
-        "@media(max-width:749px){.banner{min-height:0!important;aspect-ratio:3/4}.banner__content{position:absolute;inset:0;align-items:center!important;justify-content:center}}"
+        "@media (max-width: 749px) {.banner {min-height: 0 !important; aspect-ratio: 3/4; } .banner__content {position: absolute; inset: 0; align-items: center !important; justify-content: center; }}"
       ],
       "name": "t:sections.image-banner.presets.name",
       "settings": {
