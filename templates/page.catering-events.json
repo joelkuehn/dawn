@@ -26,7 +26,7 @@
         "buttons_nBkwJr": {
           "type": "buttons",
           "settings": {
-            "button_label_1": "View Catering Menu!",
+            "button_label_1": "View Catering Menu",
             "button_link_1": "https://cdn.shopify.com/s/files/1/0594/4957/3582/files/Night_Swim_Catering_Menu.pdf?v=1797878496",
             "button_style_secondary_1": false,
             "button_label_2": "",
@@ -41,7 +41,7 @@
       ],
       "custom_css": [
         ".banner {margin-top: 40px;}",
-        ".banner__media img {filter: brightness(0.6);}",
+        ".banner__media img {filter: brightness(0.9);}",
         ".banner__box {display: flex; flex-direction: column; align-items: center; gap: 24px; padding: 0; background: none !important;}",
         ".banner__box > * {margin: 0 !important;}",
         ".banner h2 {color: #fff;}",
@@ -50,7 +50,7 @@
       ],
       "name": "t:sections.image-banner.presets.name",
       "settings": {
-        "image": "shopify://shop_images/NSC_Catering_20260240xBlakePope.jpg",
+        "image": "shopify://shop_images/25-03-25-7581_-FDxBlakePope.jpg",
         "desktop_text_box_position": "center",
         "color_scheme": "background-1",
         "stack_images_on_mobile": true,
@@ -187,7 +187,7 @@
         "column_fpBC3L": {
           "type": "column",
           "settings": {
-            "image": "shopify://shop_images/25-03-25-7581--FDxBlakePope.jpg",
+            "image": "shopify://shop_images/NSC_Catering_20260241xBlakePope_362fb83a-86a1-46f7-ac5f-6a6934271f30.jpg",
             "title": "",
             "text": ""
           }
